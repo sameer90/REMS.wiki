@@ -1,1 +1,1 @@
-http://aim-aurora.cloudapp.net/remsV1
+http://aim-aurora.cloudapp.net/remsV2
